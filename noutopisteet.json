@@ -98,6 +98,13 @@
     "city": "Helsinki"
   },
   {
+    "id": "9941",
+    "name": "Matkahuolto pakettipiste, Nublé Parcel Point",
+    "address": "Välimerenkatu 3 liiketila 2",
+    "zip": "00180",
+    "city": "Helsinki"
+  },
+  {
     "id": "9316",
     "name": "Matkahuolto pakettipiste, K-Market Jätkäsaari",
     "address": "Välimerenkatu 5",
@@ -165,13 +172,6 @@
     "name": "Matkahuolto pakettipiste, K-Market Topeliuksenkatu",
     "address": "Eino Leinonkatu 7",
     "zip": "00250",
-    "city": "Helsinki"
-  },
-  {
-    "id": "8649",
-    "name": "Matkahuolto pakettipiste, K-Market Kaivopuisto",
-    "address": "Tehtaankatu 1",
-    "zip": "00140",
     "city": "Helsinki"
   },
   {
@@ -371,8 +371,8 @@
     "city": "Helsinki"
   },
   {
-    "id": "7314",
-    "name": "Matkahuolto pakettiautomaatti, K-Market Amerinkulma",
+    "id": "8089",
+    "name": "Matkahuolto pakettipiste, K-Market Amerinkulma",
     "address": "Mäkelänkatu 87",
     "zip": "00610",
     "city": "Helsinki"
@@ -631,16 +631,9 @@
   },
   {
     "id": "7369",
-    "name": "Matkahuolto pakettiautomaatti, Liikekeskus Ogeli",
+    "name": "Matkahuolto pakettiautomaatti, Ogelin liikekeskus",
     "address": "Kylänvanhimmantie 29",
     "zip": "00640",
-    "city": "Helsinki"
-  },
-  {
-    "id": "9889",
-    "name": "Matkahuolto pakettipiste, K-Market Arabianranta",
-    "address": "Arabiankatu 6",
-    "zip": "00560",
     "city": "Helsinki"
   },
   {
@@ -648,6 +641,13 @@
     "name": "Matkahuolto ulkoautomaatti, Otto Brandtin tie 16",
     "address": "Otto Brandtin tie 16",
     "zip": "00650",
+    "city": "Helsinki"
+  },
+  {
+    "id": "9889",
+    "name": "Matkahuolto pakettipiste, K-Market Arabianranta",
+    "address": "Arabiankatu 6",
+    "zip": "00560",
     "city": "Helsinki"
   },
   {
@@ -662,13 +662,6 @@
     "name": "Matkahuolto pakettipiste, K-Market Pikkupekka",
     "address": "Kisällinkuja 2",
     "zip": "00640",
-    "city": "Helsinki"
-  },
-  {
-    "id": "8089",
-    "name": "Matkahuolto pakettipiste, K-Market Amerinkulma",
-    "address": "Mäkelänkatu 87",
-    "zip": "00610",
     "city": "Helsinki"
   },
   {
@@ -709,6 +702,13 @@
   {
     "id": "7553",
     "name": "Matkahuolto pakettiautomaatti, S-market Pihlajamäki",
+    "address": "Meripihkatie 3",
+    "zip": "00710",
+    "city": "Helsinki"
+  },
+  {
+    "id": "4427",
+    "name": "Matkahuolto pakettipiste, R-kioski Pihlajamäki",
     "address": "Meripihkatie 3",
     "zip": "00710",
     "city": "Helsinki"
@@ -816,13 +816,6 @@
     "name": "Matkahuolto pakettipiste, K-Market Siltamäki",
     "address": "Jousimiehentie 3",
     "zip": "00740",
-    "city": "Helsinki"
-  },
-  {
-    "id": "4427",
-    "name": "Matkahuolto pakettipiste, R-kioski Pihlajamäki",
-    "address": "Meripihkatie 3",
-    "zip": "00710",
     "city": "Helsinki"
   },
   {
@@ -2471,13 +2464,6 @@
     "city": "Espoo"
   },
   {
-    "id": "6373",
-    "name": "Matkahuolto pakettiautomaatti, Sale Grani",
-    "address": "Asematie 1",
-    "zip": "02700",
-    "city": "Kauniainen"
-  },
-  {
     "id": "7251",
     "name": "Matkahuolto pakettiautomaatti, Sale Grani",
     "address": "Asematie 1",
@@ -3763,6 +3749,13 @@
     "name": "Matkahuolto pakettipiste, K-Market Katajanokka",
     "address": "Satamakatu 3",
     "zip": "00160",
+    "city": "Helsinki"
+  },
+  {
+    "id": "8649",
+    "name": "Matkahuolto pakettipiste, K-Market Kaivopuisto",
+    "address": "Tehtaankatu 1",
+    "zip": "00140",
     "city": "Helsinki"
   },
   {
@@ -5726,6 +5719,13 @@
     "city": "Kaarina"
   },
   {
+    "id": "9277",
+    "name": "Matkahuolto pakettipiste, K-Market Kuusisto",
+    "address": "Kumputie 2",
+    "zip": "21620",
+    "city": "Kuusisto"
+  },
+  {
     "id": "6780",
     "name": "Matkahuolto pakettiautomaatti, Lidl Krossi",
     "address": "Laasmäenkatu 6",
@@ -5738,13 +5738,6 @@
     "address": "Hiiskanaukeantie 16",
     "zip": "20660",
     "city": "Littoinen"
-  },
-  {
-    "id": "9277",
-    "name": "Matkahuolto pakettipiste, K-Market Kuusisto",
-    "address": "Kumputie 2",
-    "zip": "21620",
-    "city": "Kuusisto"
   },
   {
     "id": "7424",
@@ -6069,8 +6062,15 @@
     "city": "Köyliö"
   },
   {
+    "id": "7663",
+    "name": "Matkahuolto pakettiautomaatti, S-market Eura",
+    "address": "Satakunnankatu 4",
+    "zip": "27510",
+    "city": "Eura"
+  },
+  {
     "id": "9962",
-    "name": "Paketautomat, Mariehamns postkontor",
+    "name": "paketautomat, Mariehamns postkontor",
     "address": "Nygatan 6",
     "zip": "22100",
     "city": "Mariehamn"
@@ -6084,14 +6084,14 @@
   },
   {
     "id": "9961",
-    "name": "Paketautomat, Punkten Västernäs",
+    "name": "paketautomat, Punkten Västernäs",
     "address": "Måsvägen 1",
     "zip": "22100",
     "city": "Mariehamn"
   },
   {
     "id": "9964",
-    "name": "Paketautomat, Sviby postterminal",
+    "name": "paketautomat, Sviby postterminal",
     "address": "Flygfältsvägen 10",
     "zip": "22110",
     "city": "Mariehamn"
@@ -6105,84 +6105,84 @@
   },
   {
     "id": "9966",
-    "name": "Paketautomat, Maxinge, Jomala",
+    "name": "paketautomat, Maxinge, Jomala",
     "address": "Sparvägen 1",
     "zip": "22150",
     "city": "Jomala"
   },
   {
     "id": "9965",
-    "name": "Postombud Lekia Maxinge, Jomala",
+    "name": "postombud Lekia Maxinge, Jomala",
     "address": "Sparvägen 1",
     "zip": "22150",
     "city": "Jomala"
   },
   {
     "id": "9972",
-    "name": "Postombud Kea-Market, Lemland",
+    "name": "postombud Kea-Market, Lemland",
     "address": "Norrbyvägen 20",
     "zip": "22610",
     "city": "Lemland"
   },
   {
     "id": "9970",
-    "name": "Paketautomat, Mattsson's, Godby",
+    "name": "paketautomat, Mattsson's, Godby",
     "address": "von Knorringsvägen 2",
     "zip": "22410",
     "city": "Godby"
   },
   {
     "id": "9969",
-    "name": "Postombud Mattsson's, Godby",
+    "name": "postombud Mattsson's, Godby",
     "address": "von Knorringsvägen 2",
     "zip": "22410",
     "city": "Godby"
   },
   {
     "id": "9967",
-    "name": "Postombud Hugo Andersson Ab, Hammarland",
+    "name": "postombud Hugo Andersson Ab, Hammarland",
     "address": "Mörbyvägen 1",
     "zip": "22240",
     "city": "Hammarland"
   },
   {
     "id": "9973",
-    "name": "Postombud Matboden, Lumparland",
+    "name": "postombud Matboden, Lumparland",
     "address": "Lumpovägen 22",
     "zip": "22630",
     "city": "Lumparland"
   },
   {
     "id": "9974",
-    "name": "Postombud Föglöbutiken, Föglö",
+    "name": "postombud Föglöbutiken, Föglö",
     "address": "Tingsvägen 6",
     "zip": "22710",
     "city": "Föglö"
   },
   {
     "id": "9968",
-    "name": "Postombud Käringsund R&C, Eckerö",
+    "name": "postombud Käringsund R&C, Eckerö",
     "address": "Käringsundsvägen 194",
     "zip": "22270",
     "city": "Eckerö"
   },
   {
     "id": "9971",
-    "name": "Postombud Vårdö Närbutik, Vårdö",
+    "name": "postombud Vårdö Närbutik, Vårdö",
     "address": "Drottning Kristinas gata 19",
     "zip": "22550",
     "city": "Vårdö"
   },
   {
     "id": "9975",
-    "name": "Postombud Sottunga Andelshandel",
+    "name": "postombud Sottunga Andelshandel",
     "address": "Sottunga bykärna",
     "zip": "22720",
     "city": "Sottunga"
   },
   {
     "id": "9977",
-    "name": "Postombud Kumlinge Andelshandel",
+    "name": "postombud Kumlinge Andelshandel",
     "address": "Kumlingeby",
     "zip": "22820",
     "city": "Kumlinge"
@@ -6196,21 +6196,21 @@
   },
   {
     "id": "9976",
-    "name": "Postombud Kökar Skärgårdsbutik",
+    "name": "postombud Kökar Skärgårdsbutik",
     "address": "Karlby",
     "zip": "22730",
     "city": "Kökar"
   },
   {
     "id": "9979",
-    "name": "Postombud Lappo Handelslag, Lappo",
+    "name": "postombud Lappo Handelslag, Lappo",
     "address": "Finnviken, Lappo",
     "zip": "22840",
     "city": "Lappo"
   },
   {
     "id": "9980",
-    "name": "Lantbrevbärare, Brändö",
+    "name": "lantbrevbärare, Brändö",
     "address": "Finnvik, Brändöby",
     "zip": "22920",
     "city": "Brändö"
@@ -6713,13 +6713,6 @@
     "city": "Kokemäki"
   },
   {
-    "id": "6869",
-    "name": "Matkahuolto pakettiautomaatti, Lidl Ulvila",
-    "address": "Vanha Helsingintie 4",
-    "zip": "28400",
-    "city": "Ulvila"
-  },
-  {
     "id": "9416",
     "name": "Matkahuolto pakettipiste, K-Market Härkäpakari",
     "address": "Risto Rytinkatu 2",
@@ -6928,6 +6921,13 @@
     "address": "Ravannintie 1",
     "zip": "28450",
     "city": "Vanha-Ulvila"
+  },
+  {
+    "id": "6869",
+    "name": "Matkahuolto pakettiautomaatti, Lidl Ulvila",
+    "address": "Vanha Helsingintie 4",
+    "zip": "28400",
+    "city": "Ulvila"
   },
   {
     "id": "8976",
@@ -7630,13 +7630,6 @@
     "city": "Tampere"
   },
   {
-    "id": "7359",
-    "name": "Matkahuolto ulkoautomaatti, Sale Pispala",
-    "address": "Pispalan valtatie 2",
-    "zip": "33250",
-    "city": "Tampere"
-  },
-  {
     "id": "8881",
     "name": "Matkahuolto pakettipiste, K-Market Härmälä",
     "address": "Nuolialantie 40",
@@ -7698,6 +7691,13 @@
     "address": "Männistönkuja 1",
     "zip": "33410",
     "city": "Tampere"
+  },
+  {
+    "id": "7317",
+    "name": "Matkahuolto pakettiautomaatti, Prisma Pirkkala",
+    "address": "Kenkätie 4",
+    "zip": "33950",
+    "city": "Pirkkala"
   },
   {
     "id": "8834",
@@ -7873,13 +7873,6 @@
     "address": "Patamäenkatu 18",
     "zip": "33900",
     "city": "Tampere"
-  },
-  {
-    "id": "7317",
-    "name": "Matkahuolto pakettiautomaatti, Prisma Pirkkala",
-    "address": "Kenkätie 4",
-    "zip": "33950",
-    "city": "Pirkkala"
   },
   {
     "id": "8967",
@@ -8464,7 +8457,7 @@
   },
   {
     "id": "7668",
-    "name": "Matkahuolto ulkoautomaatti, Tokmanni Torniomäki Kouvola",
+    "name": "Matkahuolto ulkoautomaatti, Tokmanni Tornionmäki Kouvola",
     "address": "Palokankaantie 4",
     "zip": "45200",
     "city": "Kouvola"
@@ -10782,14 +10775,14 @@
   {
     "id": "6075",
     "name": "Matkahuolto pakettiautomaatti, S-market Kivistö",
-    "address": "Kivistöntie 30",
+    "address": "Ruukintie 81",
     "zip": "60100",
     "city": "Seinäjoki"
   },
   {
     "id": "7696",
     "name": "Matkahuolto pakettiautomaatti, S-market Kivistö",
-    "address": "Kivistöntie 30",
+    "address": "Ruukintie 81",
     "zip": "60100",
     "city": "Seinäjoki"
   },
@@ -10797,7 +10790,7 @@
     "id": "9993",
     "name": "Matkahuolto pakettipisten K-Supermarket Koskenala",
     "address": "Vuoromyllynkatu 2",
-    "zip": "60100",
+    "zip": "60220",
     "city": "Seinäjoki"
   },
   {
@@ -12006,7 +11999,7 @@
   },
   {
     "id": "6466",
-    "name": "Matkahuolto pakettiautomaatti, K-Market Pirtti",
+    "name": "Matkahuolto ulkoautomaatti, K-Market Pirtti",
     "address": "Pirtinkaari 28",
     "zip": "70820",
     "city": "Kuopio"
@@ -13238,7 +13231,7 @@
   },
   {
     "id": "9501",
-    "name": "Matkahuolto pakettipiste, K-Market Paprika",
+    "name": "Matkahuolto pakettipiste, K-Market Puolanka",
     "address": "Ouluntie 7",
     "zip": "89200",
     "city": "Puolanka"
