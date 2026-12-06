@@ -15,8 +15,8 @@
   },
   {
     "id": "9186",
-    "name": "Matkahuolto pakettipiste, K-Market Pohjoinen Rautatienkatu",
-    "address": "Pohjoinen Rautatienkatu 30",
+    "name": "Matkahuolto pakettipiste, K-Market Pohjoinen Rautatiekatu",
+    "address": "Pohjoinen Rautatiekatu 30",
     "zip": "00100",
     "city": "Helsinki"
   },
@@ -750,7 +750,7 @@
   },
   {
     "id": "7587",
-    "name": "Matkahuolto ulkoautomaatti, Tapanilan Urheilukeskus",
+    "name": "Matkahuolto ulkoautomaatti, TEMPO Tapanila",
     "address": "Erätie 3",
     "zip": "00730",
     "city": "Helsinki"
@@ -1855,16 +1855,16 @@
     "city": "Lahela"
   },
   {
-    "id": "9831",
-    "name": "Matkahuolto pakettipiste, Eläintarvike Hau & Mau",
-    "address": "Hyrylänkatu 8",
+    "id": "7697",
+    "name": "Matkahuolto pakettiautomaatti, Prisma Tuusula",
+    "address": "Autoasemankatu 4",
     "zip": "04300",
     "city": "Tuusula"
   },
   {
-    "id": "6353",
-    "name": "Matkahuolto pakettiautomaatti, K-Supermarket Hyrrä",
-    "address": "Autoasemankatu 1",
+    "id": "9831",
+    "name": "Matkahuolto pakettipiste, Eläintarvike Hau & Mau",
+    "address": "Hyrylänkatu 8",
     "zip": "04300",
     "city": "Tuusula"
   },
@@ -2884,6 +2884,13 @@
     "city": "Kerava"
   },
   {
+    "id": "6353",
+    "name": "Matkahuolto pakettiautomaatti, K-Supermarket Hyrrä",
+    "address": "Autoasemankatu 1",
+    "zip": "04300",
+    "city": "Tuusula"
+  },
+  {
     "id": "9486",
     "name": "Matkahuolto pakettipiste, K-Supermarket Hyrrä",
     "address": "Autoasemankatu 1",
@@ -2936,13 +2943,6 @@
     "id": "9040",
     "name": "Matkahuolto pakettipiste, K-Market Riskiläkuja",
     "address": "Riskiläkuja 2",
-    "zip": "01450",
-    "city": "Vantaa"
-  },
-  {
-    "id": "9362",
-    "name": "Matkahuolto pakettipiste, K-Supermarket Korso",
-    "address": "Minkkikuja 4",
     "zip": "01450",
     "city": "Vantaa"
   },
@@ -5713,7 +5713,7 @@
   },
   {
     "id": "7432",
-    "name": "Matkahuolto ulkoautomaatti, Lidl  Kaarina Keskusta",
+    "name": "Matkahuolto ulkoautomaatti, Lidl Kaarina Keskusta",
     "address": "Lautakunnankatu 7",
     "zip": "20780",
     "city": "Kaarina"
@@ -5922,6 +5922,13 @@
     "city": "Marttila"
   },
   {
+    "id": "8215",
+    "name": "Matkahuolto pakettipiste, Sale Marttila",
+    "address": "Haaparannantie 2",
+    "zip": "21490",
+    "city": "Marttila"
+  },
+  {
     "id": "9268",
     "name": "Matkahuolto pakettipiste, K-Market Orippää",
     "address": "Rasinkuja 2",
@@ -5985,13 +5992,6 @@
     "city": "Yläne"
   },
   {
-    "id": "9095",
-    "name": "Matkahuolto pakettipiste, K-Market Alastaro",
-    "address": "Loimijoentie 82",
-    "zip": "32440",
-    "city": "Alastaro"
-  },
-  {
     "id": "6267",
     "name": "Matkahuolto pakettiautomaatti, K-Supermarket Säkylä",
     "address": "Palomiehentie 9",
@@ -6018,6 +6018,13 @@
     "address": "Pyhäjärventie 4",
     "zip": "27800",
     "city": "Säkylä"
+  },
+  {
+    "id": "9095",
+    "name": "Matkahuolto pakettipiste, K-Market Alastaro",
+    "address": "Loimijoentie 82",
+    "zip": "32440",
+    "city": "Alastaro"
   },
   {
     "id": "9375",
@@ -7483,6 +7490,13 @@
     "city": "Tampere"
   },
   {
+    "id": "7666",
+    "name": "Matkahuolto pakettiautomaatti, Kauppakeskus Tullintori",
+    "address": "Tullikatu 6",
+    "zip": "33100",
+    "city": "Tampere"
+  },
+  {
     "id": "9111",
     "name": "Matkahuolto pakettipiste, K-Market Kullervonkatu",
     "address": "Kullervonkatu 9",
@@ -7497,17 +7511,17 @@
     "city": "Tampere"
   },
   {
-    "id": "7384",
-    "name": "Matkahuolto pakettiautomaatti, Kuninkaankulma Tampere",
-    "address": "Kuninkaankatu 14-16",
-    "zip": "33210",
-    "city": "Tampere"
-  },
-  {
     "id": "6256",
     "name": "Matkahuolto pakettiautomaatti, Sokos Tampere 4. krs",
     "address": "Hämeenkatu 21",
     "zip": "33200",
+    "city": "Tampere"
+  },
+  {
+    "id": "7384",
+    "name": "Matkahuolto pakettiautomaatti, Kuninkaankulma Tampere",
+    "address": "Kuninkaankatu 14-16",
+    "zip": "33210",
     "city": "Tampere"
   },
   {
@@ -7623,17 +7637,17 @@
     "city": "Tampere"
   },
   {
-    "id": "8681",
-    "name": "Matkahuolto pakettipiste, K-Market Kissanmaa",
-    "address": "Kissanmaankatu 20",
-    "zip": "33530",
+    "id": "8838",
+    "name": "Matkahuolto pakettipiste, K-Market Tahmela",
+    "address": "Tahmelan Viertotie 2",
+    "zip": "33240",
     "city": "Tampere"
   },
   {
-    "id": "8881",
-    "name": "Matkahuolto pakettipiste, K-Market Härmälä",
-    "address": "Nuolialantie 40",
-    "zip": "33900",
+    "id": "7359",
+    "name": "Matkahuolto ulkoautomaatti, Sale Pispala",
+    "address": "Pispalan valtatie 2",
+    "zip": "33250",
     "city": "Tampere"
   },
   {
@@ -7693,17 +7707,17 @@
     "city": "Tampere"
   },
   {
-    "id": "7317",
-    "name": "Matkahuolto pakettiautomaatti, Prisma Pirkkala",
-    "address": "Kenkätie 4",
-    "zip": "33950",
-    "city": "Pirkkala"
-  },
-  {
     "id": "8834",
     "name": "Matkahuolto pakettipiste, K-Market Lentävänniemi",
     "address": "Männistönkuja 2",
     "zip": "33410",
+    "city": "Tampere"
+  },
+  {
+    "id": "8681",
+    "name": "Matkahuolto pakettipiste, K-Market Kissanmaa",
+    "address": "Kissanmaankatu 20",
+    "zip": "33530",
     "city": "Tampere"
   },
   {
@@ -7833,6 +7847,13 @@
     "city": "Tampere"
   },
   {
+    "id": "8881",
+    "name": "Matkahuolto pakettipiste, K-Market Härmälä",
+    "address": "Nuolialantie 40",
+    "zip": "33900",
+    "city": "Tampere"
+  },
+  {
     "id": "8680",
     "name": "Matkahuolto pakettipiste, K-Market Peltolammi",
     "address": "Peltolamminkatu 10",
@@ -7873,6 +7894,13 @@
     "address": "Patamäenkatu 18",
     "zip": "33900",
     "city": "Tampere"
+  },
+  {
+    "id": "7317",
+    "name": "Matkahuolto pakettiautomaatti, Prisma Pirkkala",
+    "address": "Kenkätie 4",
+    "zip": "33950",
+    "city": "Pirkkala"
   },
   {
     "id": "8967",
@@ -9206,7 +9234,7 @@
   },
   {
     "id": "9703",
-    "name": "Matkahuolto pakettipiste, Neste Suolahti",
+    "name": "Matkahuolto pakettipiste, SEO Suolahti",
     "address": "Kisakatu 2",
     "zip": "44200",
     "city": "Suolahti"
@@ -11851,6 +11879,13 @@
     "city": "Kuopio"
   },
   {
+    "id": "7698",
+    "name": "Matkahuolto pakettiautomaatti K-Market Sandels",
+    "address": "Sandelsinkatu 1",
+    "zip": "70500",
+    "city": "Kuopio"
+  },
+  {
     "id": "9935",
     "name": "Matkahuolto pakettipiste, K-Market Saariaitta",
     "address": "Kullervonkatu 20",
@@ -12159,13 +12194,6 @@
     "city": "Viinijärvi"
   },
   {
-    "id": "7256",
-    "name": "Matkahuolto ulkoautomaatti, S-market Maaninka",
-    "address": "Maaningantie 30",
-    "zip": "71750",
-    "city": "Maaninka"
-  },
-  {
     "id": "7260",
     "name": "Matkahuolto ulkoautomaatti, S-market Karttula",
     "address": "Kissakuusentie 1",
@@ -12178,6 +12206,13 @@
     "address": "Keihäskoskentie 132",
     "zip": "71570",
     "city": "Syvänniemi"
+  },
+  {
+    "id": "7256",
+    "name": "Matkahuolto ulkoautomaatti, S-market Maaninka",
+    "address": "Maaningantie 30",
+    "zip": "71750",
+    "city": "Maaninka"
   },
   {
     "id": "8910",
